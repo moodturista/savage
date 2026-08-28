@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>21 Savage</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #141414, #292929);
+            color: white;
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        /* TITULO */
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 55px;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            color: #f2f2f2;
+            text-shadow: 3px 3px 10px black;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #aaaaaa;
+            font-size: 18px;
+            letter-spacing: 3px;
+        }
+
+
+        /* CONTENEDOR DE LAS 6 CAJAS */
+
+        .contenedor {
+            max-width: 1200px;
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+
+        /* ESTILO GENERAL DE LAS CAJAS */
+
+        .caja {
+            min-height: 320px;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+
+            transition: 0.4s;
+        }
+
+        .caja:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.9);
+        }
+
+
+        /* IMAGENES */
+
+        .imagen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+
+        /* CAJAS DE TEXTO */
+
+        .texto {
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .texto h2 {
+            font-size: 28px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .texto p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #dddddd;
+        }
+
+
+        /* DIFERENTES COLORES DE FONDO */
+
+        .caja2 {
+            background: #352323;
+        }
+
+        .caja4 {
+            background: #252a31;
+        }
+
+        .caja6 {
+            background: #332d24;
+        }
+
+
+        /* VIDEO */
+
+        .video {
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 320px;
+            border: none;
+        }
+
+
+        /* TEXTO DESTACADO */
+
+        .destacado {
+            color: #d94b4b;
+            font-weight: bold;
+        }
+
+
+        /* PIE DE PAGINA */
+
+        footer {
+            text-align: center;
+            margin-top: 45px;
+            color: #777;
+            font-size: 14px;
+        }
+
+
+        /* ADAPTACION PARA CELULAR */
+
+        @media(max-width: 900px) {
+
+            .contenedor {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media(max-width: 600px) {
+
+            body {
+                padding: 20px;
+            }
+
+            .contenedor {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 38px;
+            }
+
+        }
+
+        /* DATOS DEL ESTUDIANTE */
+
+.datos-estudiante {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.tarjeta-datos {
+    width: 100%;
+    max-width: 700px;
+    padding: 30px 40px;
+    border-radius: 18px;
+
+    background: linear-gradient(135deg, #1d1d1d, #352323);
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.6),
+        inset 0 0 20px rgba(255,255,255,0.02);
+
+    text-align: center;
+}
+
+.tarjeta-datos h2 {
+    font-size: 26px;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #d94b4b;
+}
+
+.tarjeta-datos p {
+    margin: 10px 0;
+    font-size: 17px;
+    color: #dddddd;
+}
+
+.tarjeta-datos span {
+    color: white;
+    font-weight: bold;
+}
+
+    </style>
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>21 Savage</h1>
+
+</header>
+
+
+
+<main class="contenedor">
+
+
+    <!-- CAJA 1 - IMAGEN -->
+
+    <div class="caja imagen">
+
+        <img
+        src="21.jpeg"
+        alt="21 Savage">
+
+    </div>
+
+
+
+    <!-- CAJA 2 - TEXTO -->
+
+    <div class="caja texto caja2">
+
+        <h2>¿Quién es 21 Savage?</h2>
+
+        <p>
+
+            <span class="destacado">21 Savage</span>, cuyo nombre real es
+            Shéyaa Bin Abraham-Joseph, es un rapero reconocido por su
+            estilo serio, oscuro y minimalista.
+
+            Su música combina historias personales,
+            experiencias de vida y sonidos característicos
+            del trap moderno.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- CAJA 3 - IMAGEN -->
+
+    <div class="caja imagen">
+
+        <img
+        src="21 savage.jpg"
+        alt="21 Savage">
+
+    </div>
+
+
+
+    <!-- CAJA 4 - TEXTO -->
+
+    <div class="caja texto caja4">
+
+        <h2>Su carrera musical</h2>
+
+        <p>
+
+            21 Savage comenzó a obtener reconocimiento dentro
+            de la escena del rap de Atlanta.
+
+            Con proyectos como
+
+            <span class="destacado">Savage Mode</span>,
+
+            <strong>Issa Album</strong>
+
+            y
+
+            <strong>I Am &gt; I Was</strong>,
+
+            logró convertirse en uno de los artistas más
+            conocidos del trap estadounidense.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- CAJA 5 - VIDEO -->
+
+    <div class="caja video">
+
+        <iframe
+        src="21 Savage - a lot (Official Video) ft. J. Cole.mp4"
+        title="21 Savage - a lot"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+        </iframe>
+
+    </div>
+
+
+
+    <!-- CAJA 6 - TEXTO -->
+
+    <div class="caja texto caja6">
+
+        <h2>A Lot</h2>
+
+        <p>
+
+            <span class="destacado">“a lot”</span>
+
+            es una de las canciones más reconocidas
+            de 21 Savage.
+
+            La canción pertenece al álbum
+
+            <strong>I Am &gt; I Was</strong>
+
+            y cuenta con la participación de
+
+            <strong>J. Cole</strong>.
+
+            Su videoclip utiliza una estética elegante,
+            seria y ligeramente oscura, mostrando una reunión
+            familiar mientras se presentan diferentes
+            contrastes entre éxito, dolor y experiencias de vida.
+
+        </p>
+
+    </div>
+
+
+</main>
+
+
+
+<footer>
+
+    Página web dedicada a 21 Savage
+
+</footer>
+
+<section class="datos-estudiante">
+    <div class="tarjeta-datos">
+        <h2>Datos del estudiante</h2>
+
+        <p><span>Nombre:</span> Raúl Derlys García Solis</p>
+        <p><span>Fecha:</span> 28/08/2026</p>
+        <p><span>Curso:</span> 3ro Informática "C"</p>
+    </div>
+</section>
+
+
+</body>
+</html>
